@@ -16,7 +16,7 @@ I turned an old laptop into a small server at home. It is a learning project and
 ```mermaid
 graph LR
     Outside([Browser outside home]) --> CF[Cloudflare<br/>email one-time code]
-    CF -- tunnel --> Server[Old laptop<br/>CasaOS / Portainer]
+    CF -- tunnel --> Server[Old laptop<br/>CasaOS and Portainer]
     PC([PC at home]) -- SSH --> Server
 ```
 
@@ -30,9 +30,11 @@ Portainer, the Cloudflare Tunnel connector, a PostgreSQL database and the fronte
 
 ![Terminal showing the kernel version, uptime and the running Docker containers](docs/containers.png)
 
+![Portainer container list with all containers running](docs/portainer.png)
+
 ## Choices
 
-- **Tunnel with an access code:** CasaOS is reachable from outside only after a code sent to my email.
+- **Tunnel with an access code:** CasaOS and Portainer are reachable from outside only after a code sent to my email.
 - **SSH only on the home network:** I have not needed SSH from outside, so I have not exposed it.
 - **Terminal over web UI:** day to day I manage the server over SSH, because it is quicker for me than going through CasaOS.
 
