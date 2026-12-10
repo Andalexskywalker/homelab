@@ -22,6 +22,8 @@ graph LR
 
 ![Cloudflare Access page asking for an email before sending a one-time login code](docs/cloudflare-access.png)
 
+![CasaOS dashboard with system status, storage and installed apps](docs/casaos.png)
+
 ## What runs on it
 
 Portainer, the Cloudflare Tunnel connector, a PostgreSQL database and the frontend and backend containers of an AI-built app (praiafinder). The screenshot was taken right after boot, with the containers already up.
