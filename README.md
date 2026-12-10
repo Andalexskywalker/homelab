@@ -20,6 +20,8 @@ graph LR
     PC([PC at home]) -- SSH --> Server
 ```
 
+![Cloudflare Access page asking for an email before sending a one-time login code](docs/cloudflare-access.png)
+
 ## Choices
 
 - **Tunnel with an access code:** CasaOS is reachable from outside only after a code sent to my email.
