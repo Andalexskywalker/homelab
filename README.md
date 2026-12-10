@@ -22,6 +22,12 @@ graph LR
 
 ![Cloudflare Access page asking for an email before sending a one-time login code](docs/cloudflare-access.png)
 
+## What runs on it
+
+Portainer, the Cloudflare Tunnel connector, a PostgreSQL database and the frontend and backend containers of an app (praiafinder). The screenshot was taken right after boot, with the containers already up.
+
+![Terminal showing the kernel version, uptime and the running Docker containers](docs/containers.png)
+
 ## Choices
 
 - **Tunnel with an access code:** CasaOS is reachable from outside only after a code sent to my email.
@@ -35,7 +41,6 @@ graph LR
 
 ## Current state and limitations
 
-- No containers or services are running permanently; Portainer is ready for them.
 - The laptop is not always on, to save electricity, so I do not host my portfolio site there.
 - No backups, firewall hardening or SSH key authentication yet.
 
@@ -44,7 +49,6 @@ graph LR
 - SSH key authentication.
 - Firewall rules with `ufw`.
 - A simple backup.
-- Running a container of my own through Portainer.
 
 ## Use of AI
 
