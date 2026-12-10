@@ -24,7 +24,7 @@ graph LR
 
 ## What runs on it
 
-Portainer, the Cloudflare Tunnel connector, a PostgreSQL database and the frontend and backend containers of an app (praiafinder). The screenshot was taken right after boot, with the containers already up.
+Portainer, the Cloudflare Tunnel connector, a PostgreSQL database and the frontend and backend containers of an AI-built app (praiafinder). The screenshot was taken right after boot, with the containers already up.
 
 ![Terminal showing the kernel version, uptime and the running Docker containers](docs/containers.png)
 
